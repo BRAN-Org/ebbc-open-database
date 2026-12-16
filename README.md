@@ -1,7 +1,7 @@
 # EBBC Open Database
 
 <p align="left">
-  <a href="https://doi.org/10.5281/zenodo.23653261"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23653261.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Maturidade-85/100%20%E2%80%A2%20Validado%20%28Cobertura%20Parcial%29-yellow" alt="Maturidade"></a> <img src="https://img.shields.io/badge/Registros-808-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.23653261"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23653261.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Maturidade-85/100%20%E2%80%A2%20Validado%20%28Cobertura%20Parcial%29-yellow" alt="Maturidade"></a> <img src="https://img.shields.io/badge/Registros-809-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
 </p>
 
 Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientometria (EBBC, 2012–2026, 3ª a 10ª edições), coletada diretamente do portal OJS oficial via OAI-PMH, com classificação de ferramentas e fontes usadas nos estudos.
@@ -14,7 +14,7 @@ Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientome
 | :--- | :--- |
 | **Fonte primária** | Portal OJS oficial do EBBC (https://ebbc.inf.br) via OAI-PMH |
 | **Cobertura** | `2008–2026` — `8/10` edições/anos |
-| **Registros** | `808` artigos (`100.0%` com PDF/arquivo, `100.0%` com resumo) |
+| **Registros** | `809` artigos (`100.0%` com PDF/arquivo, `100.0%` com resumo) |
 | **Maturidade** | 🟡 **`85/100` — Validado (Cobertura Parcial)** |
 | **Paridade de formatos** | 100% sincronizado (JSON, CSV e SQLite + FTS5) |
 | **Preservação** | Hash SHA-256 em [`provenance.json`](provenance.json) · Zenodo: [`10.5281/zenodo.23653261`](https://doi.org/10.5281/zenodo.23653261) |
@@ -30,7 +30,7 @@ Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientome
 
 ```text
 2008–2016 | 🔴 1º(2008):—  🔴 2º(2010):—  🟢 3º(2012):74  🟢 4º(2014):81  🟢 5º(2016):71
-2018–2026 | 🟢 6º(2018):98  🟢 7º(2020):90  🟢 8º(2022):86  🟢 9º(2024):137  🟢 10º(2026):171
+2018–2026 | 🟢 6º(2018):98  🟢 7º(2020):90  🟢 8º(2022):86  🟢 9º(2024):138  🟢 10º(2026):171
 ```
 
 ---
@@ -63,8 +63,8 @@ sqlite3 data/ebbc_articles.sqlite "SELECT year, COUNT(*) FROM articles GROUP BY 
 ## Notas e Limitações
 
 - As edições `1º EBBC (2008)` e `2º EBBC (2010)` não estão disponíveis no portal OJS atual da conferência.
-- Dos 808 artigos, `583` possuem DOI original e `225` trabalhos sem DOI na origem mantêm `doi: "N/A"` com ID canônico.
-- Todos os 808 registros possuem link direto para a página oficial e para o PDF.
+- Dos 809 artigos, `584` possuem DOI original e `225` trabalhos sem DOI na origem mantêm `doi: "N/A"` com ID canônico.
+- Todos os 809 registros possuem link direto para a página oficial e para o PDF.
 
 ---
 

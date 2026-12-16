@@ -8270,6 +8270,32 @@
     "is_refined": true
   },
   {
+    "id": "ebbc-2024-342",
+    "doi": "https://doi.org/10.22477/ix.ebbc.342",
+    "title": "Redes relacionais de citação metodológicas nos programas de pós-graduação em Ciência da Informação brasileiros (2019-2023)",
+    "year": 2024,
+    "authors": [
+      "Vanusa Jardim Borges",
+      "João de Melo Maricato"
+    ],
+    "keywords": [],
+    "abstract": "Analisa redes de citação de autores que embasam as metodologias adotadas em 373 teses publicadas entre 2019-2023 nos Programas de Pós-Graduação em Ciência da Informação (PPGCI) do Brasil. Os autores referenciados nas teses foram identificados na seção de Metodologia das teses, obtidas nos Repositórios Institucionais das Instituições de Ensino Superior que mantêm os referidos programas. A organização, padronização e análise dos dados foram realizadas com o auxílio das ferramentas tecnológicas Excel, Kibana e Python. Os Métodos Científicos predominantes na área são Revisão de Literatura, Pesquisas Documental, Exploratória, Descritiva e Análise de Conteúdo. Os resultados indicaram GIL, A. C.; MARCONI, M. A.; LAKATOS, E. M. e BARDIN, L. como principais autores cocitados, pelos quais se realiza o maior número de acoplamento bibliográfico de autores entre todos PPGCI brasileiros, sendo possível apresentar as afinidades metodológicas pela similaridade na aplicação dos Métodos Científicos representadas nas Redes Relacionais.",
+    "url": "https://ebbc.inf.br/ojs/index.php/ebbc/article/view/342",
+    "pdf_url": "https://ebbc.inf.br/ojs/index.php/ebbc/article/download/342/257",
+    "event_name": "Encontro Brasileiro de Bibliometria e Cientometria",
+    "edition": "9ª Edição",
+    "tools": [
+      "Excel",
+      "Python"
+    ],
+    "identifies_tool": "Excel, Python",
+    "usage_stages": [
+      "Análise de Conteúdo"
+    ],
+    "data_sources": [],
+    "is_refined": true
+  },
+  {
     "id": "ebbc-2024-351",
     "doi": "https://doi.org/10.22477/ix.ebbc.351",
     "title": "Relação de coautoria interinstitucional do Programa de Pós-graduação em Geociências da Universidade Federal do Rio Rrande do Sul",

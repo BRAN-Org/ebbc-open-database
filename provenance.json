@@ -4,16 +4,16 @@
   "scraped_at": "2026-11-05T09:47:00Z",
   "extractor_name": "ebbc_oai_harvester_v2",
   "extractor_version": "2.0.0",
-  "raw_data_sha256": "b7e01db53fca1ddbde0792ffaed9093f3b71b09fcf049ceb23d78a395aa80c21",
+  "raw_data_sha256": "307b462c6fa353ea175267cb127887aaa7d84ff1e85f0280b9226798b288ee8a",
   "health_level": "YELLOW",
-  "total_records": 808,
+  "total_records": 809,
   "missing_doi_count": 225,
   "missing_abstract_count": 0,
   "notes": "Acervo de anais e conferências EBBC (2012-2026, edições 3ª a 10ª) 100% espelhado diretamente da fonte oficial OJS via API OAI-PMH. Zero DOIs inventados: 583 DOIs reais preservados da fonte e 225 trabalhos sem DOI na origem registrados como N/A com IDs canônicos. 100% de cobertura de PDFs e URLs oficiais.",
   "doi_resolution_rate": 1.0,
   "global_identification_rate": 1.0,
   "identifiers_breakdown": {
-    "DOI_RESOLVED": 583,
+    "DOI_RESOLVED": 584,
     "DOI_UNRESOLVED": 0,
     "OJS_INTERNAL_ID": 0,
     "CANONICAL_SLUG": 225,
@@ -23,7 +23,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T12:29:12.425855+00:00",
+  "last_audit_at": "2026-12-16T20:35:33.731282+00:00",
   "audit_history": [
     {
       "timestamp": "2026-11-03T09:29:07.379172+00:00",
@@ -87,13 +87,34 @@
         "PERMALINK_URI": 0,
         "ORPHAN_UNIDENTIFIED": 0
       }
+    },
+    {
+      "timestamp": "2026-12-16T20:35:33.731282+00:00",
+      "auditor": "crona-bot[bot]",
+      "total_records": 809,
+      "total_checked": 0,
+      "valid_count": 584,
+      "broken_count": 0,
+      "resolution_rate": 1.0,
+      "global_identification_rate": 1.0,
+      "identifiers_breakdown": {
+        "DOI_RESOLVED": 584,
+        "DOI_UNRESOLVED": 0,
+        "OJS_INTERNAL_ID": 0,
+        "CANONICAL_SLUG": 225,
+        "HANDLE_SYSTEM": 0,
+        "UUID_IDENTIFIER": 0,
+        "CONTENT_HASH": 0,
+        "PERMALINK_URI": 0,
+        "ORPHAN_UNIDENTIFIED": 0
+      }
     }
   ],
-  "last_audited_at": "2026-12-16T12:29:12.425855+00:00",
+  "last_audited_at": "2026-12-16T20:35:33.731282+00:00",
   "checksums": {
-    "ebbc_articles.json": "b7e01db53fca1ddbde0792ffaed9093f3b71b09fcf049ceb23d78a395aa80c21",
-    "ebbc_articles.csv": "4f28281e773d8ace1eed721ebc7924c6db0ab40b768be6958acb4d08ace7166d",
-    "ebbc_articles.sqlite": "7c07eca8fad74fead3cac9aaa05e237c4e829acd34ec21d05b7e56f5c2fd4ecb"
+    "ebbc_articles.json": "307b462c6fa353ea175267cb127887aaa7d84ff1e85f0280b9226798b288ee8a",
+    "ebbc_articles.csv": "34d678b3f10957da888f501e33ca22a40c2bfda8ada2ac698684ace1fb44ca4e",
+    "ebbc_articles.sqlite": "f1f379a028f21f2ccb89327c1e91aa92099af82ab3e4ed0f12e08f9448595252"
   },
   "zenodo_doi": "10.5281/zenodo.23653261",
   "curation_stage": "AUDITED",
@@ -149,6 +170,12 @@
       "score": 85,
       "zone": "YELLOW",
       "total_records": 808
+    },
+    {
+      "timestamp": "2026-12-16T20:35:33.731282+00:00",
+      "score": 85,
+      "zone": "YELLOW",
+      "total_records": 809
     }
   ],
   "quality_diagnostics": {
@@ -176,6 +203,6 @@
     "caps_applied": [
       "Cobertura histórica parcial (80.0% < 95%, teto 85)"
     ],
-    "calculated_at": "2026-12-16T12:29:12.439740+00:00"
+    "calculated_at": "2026-12-16T20:35:33.745511+00:00"
   }
 }
