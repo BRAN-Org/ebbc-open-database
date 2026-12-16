@@ -121,9 +121,9 @@
   "temporal_coverage": {
     "span": "2008–2026",
     "cadence": "biennial-even",
-    "expected_editions_total": 10,
+    "expected_editions_total": 9,
     "cataloged_editions_total": 8,
-    "coverage_ratio": 0.8,
+    "coverage_ratio": 0.8889,
     "cataloged_years": [
       2012,
       2014,
@@ -147,14 +147,16 @@
     ],
     "missing_editions": [
       {
-        "edition": "1º EBBC",
-        "year": 2008,
-        "reason": "Anais anteriores ao portal OJS atual (Rio de Janeiro)"
-      },
-      {
         "edition": "2º EBBC",
         "year": 2010,
-        "reason": "Anais anteriores ao portal OJS atual (Rio de Janeiro)"
+        "reason": "Anais anteriores ao portal OJS atual"
+      }
+    ],
+    "editions_without_papers": [
+      {
+        "edition": "1º EBBC",
+        "year": 2008,
+        "reason": "Edição realizada sem submissão/publicação de trabalhos (não conta como lacuna)"
       }
     ]
   },
@@ -190,7 +192,7 @@
   },
   "maturity_score": {
     "score": 85,
-    "raw_score": 94.0,
+    "raw_score": 96.7,
     "zone": "YELLOW",
     "label": "Validado (Cobertura Parcial)",
     "breakdown": {
@@ -198,11 +200,11 @@
       "format_parity_and_hashes": 10.0,
       "traceability_and_access": 20.0,
       "bibliographic_completeness": 15.0,
-      "historical_coverage": 24.0
+      "historical_coverage": 26.7
     },
     "caps_applied": [
-      "Cobertura histórica parcial (80.0% < 95%, teto 85)"
+      "Cobertura histórica parcial (88.9% < 95%, teto 85)"
     ],
-    "calculated_at": "2026-12-16T20:35:33.745511+00:00"
+    "calculated_at": "2026-12-16T22:08:52.745080+00:00"
   }
 }
