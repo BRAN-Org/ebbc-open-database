@@ -23,7 +23,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T12:05:07.748023+00:00",
+  "last_audit_at": "2026-12-16T12:29:12.425855+00:00",
   "audit_history": [
     {
       "timestamp": "2026-11-03T09:29:07.379172+00:00",
@@ -68,7 +68,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T12:05:07.748023+00:00",
+      "timestamp": "2026-12-16T12:29:12.425855+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 808,
       "total_checked": 0,
@@ -89,7 +89,7 @@
       }
     }
   ],
-  "last_audited_at": "2026-12-16T12:05:07.748023+00:00",
+  "last_audited_at": "2026-12-16T12:29:12.425855+00:00",
   "checksums": {
     "ebbc_articles.json": "b7e01db53fca1ddbde0792ffaed9093f3b71b09fcf049ceb23d78a395aa80c21",
     "ebbc_articles.csv": "4f28281e773d8ace1eed721ebc7924c6db0ab40b768be6958acb4d08ace7166d",
@@ -137,29 +137,45 @@
       }
     ]
   },
-  "trust_score": {
-    "score": 84,
-    "raw_score": 94.0,
-    "zone": "YELLOW",
-    "label": "Fiel à Fonte (Cobertura Parcial)",
-    "breakdown": {
-      "schema_compliance": 25.0,
-      "historical_coverage": 24.0,
-      "traceability": 20.0,
-      "metadata_completeness": 15.0,
-      "preservation": 10.0
-    },
-    "caps_applied": [
-      "Cobertura histórica parcial (80.0% < 95%, teto 84)"
-    ],
-    "calculated_at": "2026-12-16T12:05:07.755746+00:00"
-  },
   "score_history": [
     {
       "timestamp": "2026-12-16T12:05:07.748023+00:00",
       "score": 84,
       "zone": "YELLOW",
       "total_records": 808
+    },
+    {
+      "timestamp": "2026-12-16T12:29:12.425855+00:00",
+      "score": 85,
+      "zone": "YELLOW",
+      "total_records": 808
     }
-  ]
+  ],
+  "quality_diagnostics": {
+    "duplicate_ids_count": 0,
+    "empty_authors_count": 0,
+    "bad_encoding_count": 0,
+    "format_parity_ok": true,
+    "fts5_ok": true,
+    "pdf_coverage_rate": 1.0,
+    "url_or_pdf_coverage_rate": 1.0,
+    "abstract_coverage_rate": 1.0
+  },
+  "maturity_score": {
+    "score": 85,
+    "raw_score": 94.0,
+    "zone": "YELLOW",
+    "label": "Validado (Cobertura Parcial)",
+    "breakdown": {
+      "schema_and_uniqueness": 25.0,
+      "format_parity_and_hashes": 10.0,
+      "traceability_and_access": 20.0,
+      "bibliographic_completeness": 15.0,
+      "historical_coverage": 24.0
+    },
+    "caps_applied": [
+      "Cobertura histórica parcial (80.0% < 95%, teto 85)"
+    ],
+    "calculated_at": "2026-12-16T12:29:12.439740+00:00"
+  }
 }
