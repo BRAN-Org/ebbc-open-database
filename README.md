@@ -4,7 +4,7 @@
   <a href="https://doi.org/10.5281/zenodo.23653261"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23653261.svg" alt="Zenodo DOI"></a>
   <a href="provenance.json"><img src="https://img.shields.io/badge/Identifica%C3%A7%C3%A3o-100%25-brightgreen.svg" alt="Identificação"></a>
   <a href="schemas/article.v1.schema.json"><img src="https://img.shields.io/badge/Schema-article.v1-blue.svg" alt="Schema"></a>
-  <a href="#-síntese-do-acervo--governança"><img src="https://img.shields.io/badge/Confiabilidade-Alta%20Fidelidade%20(OAI--PMH)-brightgreen" alt="Confiabilidade"></a>
+  <a href="#-síntese-do-acervo--governança"><img src="https://img.shields.io/badge/Confiabilidade-84/100%20%E2%80%A2%20Cobertura%20Parcial-yellow" alt="Confiabilidade"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey.svg" alt="CC BY-NC-SA 4.0"></a>
   <a href="#-como-usar-os-dados"><img src="https://img.shields.io/badge/Formatos-SQLite_%7C_CSV_%7C_JSON-blue.svg" alt="Formatos"></a>
 </p>
@@ -16,7 +16,7 @@ Base de dados aberta contendo todos os anais das edições do Encontro Brasileir
 ## 📊 Síntese do Acervo & Governança
 
 > [!NOTE]
-> **Status de Confiabilidade:** 🟢 **Alta Fidelidade (OAI-PMH Oficial)**  
+> **Índice de Confiabilidade:** 🟡 **84/100 — Fiel à Fonte (Cobertura Parcial)**  
 > 📌 **Diagnóstico Metodológico:** Todos os 808 artigos disponibilizados no portal oficial do evento (edições 3ª a 10ª, 2012–2026) foram catalogados via harvester OAI-PMH oficial com 100% de integridade, 100% de links diretos para PDFs originais (808/808) e URLs canônicas. Fidelidade estrita aos metadados de origem: 583 trabalhos possuem DOI original do evento e 225 trabalhos sem atribuição de DOI na origem são preservados como `doi: "N/A"` sob identificadores canônicos, com zero inventividade sintética.
 
 | Métrica / Atributo | Detalhes do Acervo |
@@ -27,6 +27,29 @@ Base de dados aberta contendo todos os anais das edições do Encontro Brasileir
 | **Integridade Criptográfica** | Hash SHA-256 por arquivo e rastreabilidade estrita (`provenance.json`) |
 | **Formatos Disponíveis** | SQLite3 (`.sqlite`), CSV (UTF-8 BOM), JSON, BibTeX (`.bib`), RIS (`.ris`) |
 | **Licença dos Dados** | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Uso acadêmico; vedada ingestão por IA comercial) |
+
+---
+
+## 📅 Cobertura Temporal e Lacunas do Acervo
+
+- **Edições / Anos catalogados:** `8` de `10` (`80.0%`)  
+- **Período histórico:** `2008–2026`  
+- **Lacunas identificadas:** 2 edição(ões) ausente(s) na fonte primária (2008–2010)
+
+> **Legenda:** `🟢 Presente no banco` · `🔴 Lacuna histórica (ausente na fonte)` · `⚪ Ano sem edição oficial`
+
+| Edição | Ano | Status | Registros | Observação |
+| :---: | :---: | :---: | :---: | :--- |
+| **1º EBBC** | 2008 | 🔴 Lacuna | 0 | Edição anterior ao portal OJS atual (Rio de Janeiro) |
+| **2º EBBC** | 2010 | 🔴 Lacuna | 0 | Edição anterior ao portal OJS atual (Rio de Janeiro) |
+| **3º EBBC** | 2012 | 🟢 Presente | 74 | Anais OJS / OAI-PMH |
+| **4º EBBC** | 2014 | 🟢 Presente | 81 | Anais OJS / OAI-PMH |
+| **5º EBBC** | 2016 | 🟢 Presente | 71 | Anais OJS / OAI-PMH |
+| **6º EBBC** | 2018 | 🟢 Presente | 98 | Anais OJS / OAI-PMH |
+| **7º EBBC** | 2020 | 🟢 Presente | 90 | Anais OJS / OAI-PMH |
+| **8º EBBC** | 2022 | 🟢 Presente | 86 | Anais OJS / OAI-PMH |
+| **9º EBBC** | 2024 | 🟢 Presente | 137 | Anais OJS / OAI-PMH |
+| **10º EBBC** | 2026 | 🟢 Presente | 171 | Anais OJS / OAI-PMH |
 
 ---
 

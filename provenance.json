@@ -4,8 +4,8 @@
   "scraped_at": "2026-11-05T09:47:00Z",
   "extractor_name": "ebbc_oai_harvester_v2",
   "extractor_version": "2.0.0",
-  "raw_data_sha256": "421e6bcf979b0f9c731d6deb4aea9653555324f44f1f532b27ad524dac6100d1",
-  "health_level": "HIGH_FIDELITY",
+  "raw_data_sha256": "b7e01db53fca1ddbde0792ffaed9093f3b71b09fcf049ceb23d78a395aa80c21",
+  "health_level": "YELLOW",
   "total_records": 808,
   "missing_doi_count": 225,
   "missing_abstract_count": 0,
@@ -23,7 +23,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-11-05T09:47:00Z",
+  "last_audit_at": "2026-12-16T12:05:07.748023+00:00",
   "audit_history": [
     {
       "timestamp": "2026-11-03T09:29:07.379172+00:00",
@@ -66,12 +66,100 @@
         "PERMALINK_URI": 0,
         "ORPHAN_UNIDENTIFIED": 0
       }
+    },
+    {
+      "timestamp": "2026-12-16T12:05:07.748023+00:00",
+      "auditor": "crona-bot[bot]",
+      "total_records": 808,
+      "total_checked": 0,
+      "valid_count": 583,
+      "broken_count": 0,
+      "resolution_rate": 1.0,
+      "global_identification_rate": 1.0,
+      "identifiers_breakdown": {
+        "DOI_RESOLVED": 583,
+        "DOI_UNRESOLVED": 0,
+        "OJS_INTERNAL_ID": 0,
+        "CANONICAL_SLUG": 225,
+        "HANDLE_SYSTEM": 0,
+        "UUID_IDENTIFIER": 0,
+        "CONTENT_HASH": 0,
+        "PERMALINK_URI": 0,
+        "ORPHAN_UNIDENTIFIED": 0
+      }
     }
   ],
-  "last_audited_at": "2026-11-09T13:23:59.440174+00:00",
+  "last_audited_at": "2026-12-16T12:05:07.748023+00:00",
   "checksums": {
-    "ebbc_articles.json": "421e6bcf979b0f9c731d6deb4aea9653555324f44f1f532b27ad524dac6100d1",
+    "ebbc_articles.json": "b7e01db53fca1ddbde0792ffaed9093f3b71b09fcf049ceb23d78a395aa80c21",
     "ebbc_articles.csv": "4f28281e773d8ace1eed721ebc7924c6db0ab40b768be6958acb4d08ace7166d",
     "ebbc_articles.sqlite": "7c07eca8fad74fead3cac9aaa05e237c4e829acd34ec21d05b7e56f5c2fd4ecb"
-  }
+  },
+  "zenodo_doi": "10.5281/zenodo.23653261",
+  "curation_stage": "AUDITED",
+  "temporal_coverage": {
+    "span": "2008–2026",
+    "cadence": "biennial-even",
+    "expected_editions_total": 10,
+    "cataloged_editions_total": 8,
+    "coverage_ratio": 0.8,
+    "cataloged_years": [
+      2012,
+      2014,
+      2016,
+      2018,
+      2020,
+      2022,
+      2024,
+      2026
+    ],
+    "no_event_years": [
+      2009,
+      2011,
+      2013,
+      2015,
+      2017,
+      2019,
+      2021,
+      2023,
+      2025
+    ],
+    "missing_editions": [
+      {
+        "edition": "1º EBBC",
+        "year": 2008,
+        "reason": "Anais anteriores ao portal OJS atual (Rio de Janeiro)"
+      },
+      {
+        "edition": "2º EBBC",
+        "year": 2010,
+        "reason": "Anais anteriores ao portal OJS atual (Rio de Janeiro)"
+      }
+    ]
+  },
+  "trust_score": {
+    "score": 84,
+    "raw_score": 94.0,
+    "zone": "YELLOW",
+    "label": "Fiel à Fonte (Cobertura Parcial)",
+    "breakdown": {
+      "schema_compliance": 25.0,
+      "historical_coverage": 24.0,
+      "traceability": 20.0,
+      "metadata_completeness": 15.0,
+      "preservation": 10.0
+    },
+    "caps_applied": [
+      "Cobertura histórica parcial (80.0% < 95%, teto 84)"
+    ],
+    "calculated_at": "2026-12-16T12:05:07.755746+00:00"
+  },
+  "score_history": [
+    {
+      "timestamp": "2026-12-16T12:05:07.748023+00:00",
+      "score": 84,
+      "zone": "YELLOW",
+      "total_records": 808
+    }
+  ]
 }
