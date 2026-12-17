@@ -13,7 +13,7 @@ Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientome
 | Atributo | Valor |
 | :--- | :--- |
 | **Fonte primária** | Portal OJS oficial do EBBC (https://ebbc.inf.br) via OAI-PMH |
-| **Cobertura** | `2008–2026` — `8/10` edições/anos |
+| **Cobertura** | `2008–2026` — `8/9` edições com trabalhos |
 | **Registros** | `809` artigos (`100.0%` com PDF/arquivo, `100.0%` com resumo) |
 | **Maturidade** | 🟡 **`85/100` — Validado (Cobertura Parcial)** |
 | **Paridade de formatos** | 100% sincronizado (JSON, CSV e SQLite + FTS5) |
@@ -23,13 +23,13 @@ Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientome
 
 ## Cobertura por Ano / Edição
 
-- **Edições / anos catalogados:** `8/10` (`80.0%`)  
-- **Lacunas identificadas:** 2 edição(ões) ausente(s) na fonte (2008–2010).
+- **Edições com trabalhos catalogadas:** `8/9` (`88.9%`)  
+- **Lacunas identificadas:** 1 edição ausente na fonte (2º EBBC, 2010). O 1º EBBC (2008) não teve trabalhos publicados e não conta como lacuna.
 
-`🟢 Presente` · `🔴 Lacuna na fonte` · `⚪ Ano sem edição`
+`🟢 Presente` · `🔴 Lacuna na fonte` · `⚪ Edição sem trabalhos`
 
 ```text
-2008–2016 | 🔴 1º(2008):—  🔴 2º(2010):—  🟢 3º(2012):74  🟢 4º(2014):81  🟢 5º(2016):71
+2008–2016 | ⚪ 1º(2008):—  🔴 2º(2010):—  🟢 3º(2012):74  🟢 4º(2014):81  🟢 5º(2016):71
 2018–2026 | 🟢 6º(2018):98  🟢 7º(2020):90  🟢 8º(2022):86  🟢 9º(2024):138  🟢 10º(2026):171
 ```
 
@@ -62,7 +62,8 @@ sqlite3 data/ebbc_articles.sqlite "SELECT year, COUNT(*) FROM articles GROUP BY 
 
 ## Notas e Limitações
 
-- As edições `1º EBBC (2008)` e `2º EBBC (2010)` não estão disponíveis no portal OJS atual da conferência.
+- O `1º EBBC (2008)` não teve trabalhos publicados, por isso fica fora do total esperado de edições.
+- O `2º EBBC (2010)` não está disponível no portal OJS atual da conferência; é a única lacuna da série.
 - Dos 809 artigos, `584` possuem DOI original e `225` trabalhos sem DOI na origem mantêm `doi: "N/A"` com ID canônico.
 - Todos os 809 registros possuem link direto para a página oficial e para o PDF.
 
