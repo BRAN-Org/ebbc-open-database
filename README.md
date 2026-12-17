@@ -1,7 +1,7 @@
 # EBBC Open Database
 
 <p align="left">
-  <a href="https://doi.org/10.5281/zenodo.23653261"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23653261.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Maturidade-85/100%20%E2%80%A2%20Validado%20%28Cobertura%20Parcial%29-yellow" alt="Maturidade"></a> <img src="https://img.shields.io/badge/Registros-809-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.23653261"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23653261.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Status-Parcial-yellow" alt="Status"></a> <img src="https://img.shields.io/badge/Registros-809-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
 </p>
 
 Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientometria (EBBC, 2012–2026, 3ª a 10ª edições), coletada diretamente do portal OJS oficial via OAI-PMH, com classificação de ferramentas e fontes usadas nos estudos.
@@ -15,7 +15,8 @@ Base de dados aberta dos anais do Encontro Brasileiro de Bibliometria e Cientome
 | **Fonte primária** | Portal OJS oficial do EBBC (https://ebbc.inf.br) via OAI-PMH |
 | **Cobertura** | `2008–2026` — `8/9` edições com trabalhos |
 | **Registros** | `809` artigos (`100.0%` com PDF/arquivo, `100.0%` com resumo) |
-| **Maturidade** | 🟡 **`85/100` — Validado (Cobertura Parcial)** |
+| **Status** | 🟡 **Parcial** (`CI: OK`, 0 duplicados, SHA-256 verificado) |
+| **Completude** | Autores `100.0%` · Resumos `100.0%` · Keywords `60.0%` · PDF `100.0%` |
 | **Paridade de formatos** | 100% sincronizado (JSON, CSV e SQLite + FTS5) |
 | **Preservação** | Hash SHA-256 em [`provenance.json`](provenance.json) · Zenodo: [`10.5281/zenodo.23653261`](https://doi.org/10.5281/zenodo.23653261) |
 

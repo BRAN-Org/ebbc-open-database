@@ -4,7 +4,7 @@
   "scraped_at": "2026-11-05T09:47:00Z",
   "extractor_name": "ebbc_oai_harvester_v2",
   "extractor_version": "2.0.0",
-  "raw_data_sha256": "307b462c6fa353ea175267cb127887aaa7d84ff1e85f0280b9226798b288ee8a",
+  "raw_data_sha256": "e9a4b87a633389a0a16b4fd358d70831a211f9a5723bc0c844885627bc6f6b43",
   "health_level": "YELLOW",
   "total_records": 809,
   "missing_doi_count": 225,
@@ -23,7 +23,7 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T20:35:33.731282+00:00",
+  "last_audit_at": "2026-12-17T07:52:20.471312+00:00",
   "audit_history": [
     {
       "timestamp": "2026-11-03T09:29:07.379172+00:00",
@@ -89,7 +89,7 @@
       }
     },
     {
-      "timestamp": "2026-12-16T20:35:33.731282+00:00",
+      "timestamp": "2026-12-17T07:52:20.471312+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 809,
       "total_checked": 0,
@@ -110,9 +110,9 @@
       }
     }
   ],
-  "last_audited_at": "2026-12-16T20:35:33.731282+00:00",
+  "last_audited_at": "2026-12-17T07:52:20.471312+00:00",
   "checksums": {
-    "ebbc_articles.json": "307b462c6fa353ea175267cb127887aaa7d84ff1e85f0280b9226798b288ee8a",
+    "ebbc_articles.json": "e9a4b87a633389a0a16b4fd358d70831a211f9a5723bc0c844885627bc6f6b43",
     "ebbc_articles.csv": "34d678b3f10957da888f501e33ca22a40c2bfda8ada2ac698684ace1fb44ca4e",
     "ebbc_articles.sqlite": "f1f379a028f21f2ccb89327c1e91aa92099af82ab3e4ed0f12e08f9448595252"
   },
@@ -160,51 +160,23 @@
       }
     ]
   },
-  "score_history": [
-    {
-      "timestamp": "2026-12-16T12:05:07.748023+00:00",
-      "score": 84,
-      "zone": "YELLOW",
-      "total_records": 808
-    },
-    {
-      "timestamp": "2026-12-16T12:29:12.425855+00:00",
-      "score": 85,
-      "zone": "YELLOW",
-      "total_records": 808
-    },
-    {
-      "timestamp": "2026-12-16T20:35:33.731282+00:00",
-      "score": 85,
-      "zone": "YELLOW",
-      "total_records": 809
-    }
-  ],
   "quality_diagnostics": {
     "duplicate_ids_count": 0,
     "empty_authors_count": 0,
     "bad_encoding_count": 0,
     "format_parity_ok": true,
     "fts5_ok": true,
+    "authors_coverage_rate": 1.0,
+    "abstract_coverage_rate": 1.0,
+    "keywords_coverage_rate": 0.5995,
     "pdf_coverage_rate": 1.0,
-    "url_or_pdf_coverage_rate": 1.0,
-    "abstract_coverage_rate": 1.0
+    "url_or_pdf_coverage_rate": 1.0
   },
-  "maturity_score": {
-    "score": 85,
-    "raw_score": 96.7,
+  "dataset_status": {
+    "status": "PARCIAL",
+    "label": "Parcial",
     "zone": "YELLOW",
-    "label": "Validado (Cobertura Parcial)",
-    "breakdown": {
-      "schema_and_uniqueness": 25.0,
-      "format_parity_and_hashes": 10.0,
-      "traceability_and_access": 20.0,
-      "bibliographic_completeness": 15.0,
-      "historical_coverage": 26.7
-    },
-    "caps_applied": [
-      "Cobertura histórica parcial (88.9% < 95%, teto 85)"
-    ],
-    "calculated_at": "2026-12-16T22:08:52.745080+00:00"
+    "integrity_ok": true,
+    "calculated_at": "2026-12-17T07:52:20.477813+00:00"
   }
 }
